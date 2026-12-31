@@ -78,6 +78,7 @@
   --rail-pad: 12px;
   --rail-fade: 24px;
   --marquee: 46s;
+  --headline-budget: 460px;
 }
 
 @media (min-width: 720px) {
@@ -87,6 +88,7 @@
     --frame-w: 90px;
     --rail-pad: 20px;
     --rail-fade: 40px;
+    --headline-budget: 564px;
   }
 }
 @media (min-width: 1080px) {
@@ -317,18 +319,38 @@ select {
   padding-block: 32px 40px;
 }
 
+/* Long headline: 5.4vw gives ~4 lines, the svh term keeps the CTA and bottom rail above the fold. */
 .headline {
-  max-width: 16ch;
-  font-size: clamp(2.75rem, 11vw, 9rem);
-  font-size: clamp(2.75rem, min(11vw, 15.5svh), 9rem);
+  max-width: 100%;
+  font-size: clamp(2rem, min(5.4vw, calc((100svh - var(--headline-budget)) / 4.3)), 4.875rem);
   font-weight: 700;
-  line-height: 0.95;
+  line-height: 1.05;
   letter-spacing: -0.04em;
   color: var(--ink);
   text-wrap: balance;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   font-variant-ligatures: none;
 }
+
+@media (max-width: 719px) {
+  .headline {
+    font-size: clamp(1.75rem, min(10vw, calc((100svh - var(--headline-budget)) / 7.5)), 2.6rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+}
+
+/* Shorter desktop screens: slimmer rails leave more height for the headline. */
+@media (min-width: 720px) and (max-height: 820px) {
+  :root {
+    --frame-h: 88px;
+    --frame-w: 70px;
+    --rail-pad: 14px;
+    --headline-budget: 492px;
+  }
+}
+
+
 
 .cta {
   display: inline-flex;
@@ -376,6 +398,26 @@ select {
 @media (min-width: 720px) {
   .cta {
     margin-top: 40px;
+  }
+}
+
+/* Short phones: tighten rails and spacing so the long text and CTA still fit above the fold. */
+@media (max-width: 719px) and (max-height: 650px) {
+  :root {
+    --frame-h: 64px;
+    --frame-w: 52px;
+    --rail-pad: 8px;
+    --headline-budget: 380px;
+  }
+  .hero-wrap {
+    padding-block: 12px;
+  }
+  .hero-core {
+    padding-block: 16px 20px;
+  }
+  .cta {
+    min-height: 52px;
+    margin-top: 16px;
   }
 }
 
