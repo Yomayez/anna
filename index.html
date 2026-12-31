@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аня — наши даты</title>
+  <meta name="description" content="Восемь дат: от первой переписки до первого совместного нового года.">
+  <meta name="theme-color" content="#f4eee3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="main-text">
+
+      <!-- Верхняя лента: 12 кадров + дубликат для бесшовной прокрутки -->
+      <div id="rabbits-top" class="rail rail--top" role="group" aria-label="Лента с кроликами сверху">
+        <div class="rail-track">
+          <ul class="rail-set">
+            <li class="frame"><img src="assets/rabbits/rabbit-01.jpg" alt="Кролик, кадр 1" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-02.jpg" alt="Кролик, кадр 2" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-03.jpg" alt="Кролик, кадр 3" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-04.jpg" alt="Кролик, кадр 4" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-05.jpg" alt="Кролик, кадр 5" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-06.jpg" alt="Кролик, кадр 6" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-07.jpg" alt="Кролик, кадр 7" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-08.jpg" alt="Кролик, кадр 8" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-09.jpg" alt="Кролик, кадр 9" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-10.jpg" alt="Кролик, кадр 10" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-11.jpg" alt="Кролик, кадр 11" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-12.jpg" alt="Кролик, кадр 12" width="90" height="112" draggable="false"></li>
+          </ul>
+          <ul class="rail-set" aria-hidden="true">
+            <li class="frame"><img src="assets/rabbits/rabbit-01.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-02.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-03.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-04.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-05.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-06.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-07.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-08.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-09.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-10.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-11.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-12.jpg" alt="" width="90" height="112" draggable="false"></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="wrap hero-wrap">
+          <header class="masthead">
+            <p class="wordmark"><span class="wordmark-mark" aria-hidden="true"></span>аня</p>
+            <p class="range">07\11\26 — 31\12\26</p>
+          </header>
+
+          <div class="hero-core">
+            <!--
+              ГЛАВНЫЙ ТЕКСТ: это заглушка. Замените текст внутри h1 (#main-text) на свой —
+              заголовок сам подстроит размер, переносы и высоту первого экрана.
+            -->
+            <h1 id="main-text" data-main-text class="headline">Здесь будет наш главный текст</h1>
+
+            <a id="dates-button" class="cta" href="#dates">Наши даты <span class="cta-arrow" aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Нижняя лента: те же 12 кадров, едет в обратную сторону -->
+      <div id="rabbits-bottom" class="rail rail--bottom" role="group" aria-label="Лента с кроликами снизу">
+        <div class="rail-track">
+          <ul class="rail-set">
+            <li class="frame"><img src="assets/rabbits/rabbit-01.jpg" alt="Кролик, кадр 1" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-02.jpg" alt="Кролик, кадр 2" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-03.jpg" alt="Кролик, кадр 3" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-04.jpg" alt="Кролик, кадр 4" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-05.jpg" alt="Кролик, кадр 5" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-06.jpg" alt="Кролик, кадр 6" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-07.jpg" alt="Кролик, кадр 7" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-08.jpg" alt="Кролик, кадр 8" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-09.jpg" alt="Кролик, кадр 9" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-10.jpg" alt="Кролик, кадр 10" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-11.jpg" alt="Кролик, кадр 11" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-12.jpg" alt="Кролик, кадр 12" width="90" height="112" draggable="false"></li>
+          </ul>
+          <ul class="rail-set" aria-hidden="true">
+            <li class="frame"><img src="assets/rabbits/rabbit-01.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-02.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-03.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-04.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-05.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-06.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-07.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-08.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-09.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-10.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-11.jpg" alt="" width="90" height="112" draggable="false"></li>
+            <li class="frame"><img src="assets/rabbits/rabbit-12.jpg" alt="" width="90" height="112" draggable="false"></li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="dates" class="dates" tabindex="-1" aria-labelledby="dates-title">
+      <div class="wrap">
+        <header class="dates-head">
+          <h2 id="dates-title" class="dates-title">Наши даты<span class="title-mark" aria-hidden="true"></span></h2>
+          <p class="dates-count">8 записей</p>
+        </header>
+
+        <ol id="dates-list" class="dates-list">
+          <li><span class="d-date">07\11\26</span> <span class="d-sep">|</span> <span class="d-desc">Начало нашей переписки</span></li>
+          <li><span class="d-date">08\11\26</span> <span class="d-sep">|</span> <span class="d-desc">Мы впервые встретились</span></li>
+          <li><span class="d-date">14\11\26</span> <span class="d-sep">|</span> <span class="d-desc">Наш первый совместный просмотр</span></li>
+          <li><span class="d-date">24\11\26</span> <span class="d-sep">|</span> <span class="d-desc">Мы наконец-то признались друг другу в чувствах</span></li>
+          <li><span class="d-date">05\12\26</span> <span class="d-sep">|</span> <span class="d-desc">Наш первый поцелуй в щеку</span></li>
+          <li><span class="d-date">14\12\26</span> <span class="d-sep">|</span> <span class="d-desc">Наш первый поцелуй не в щеку</span></li>
+          <li><span class="d-date">24\12\26</span> <span class="d-sep">|</span> <span class="d-desc">Наша "годовщина"</span></li>
+          <li><span class="d-date">31\12\26</span> <span class="d-sep">|</span> <span class="d-desc">Наш первый совместный новый год</span></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-wrap">
+      <p class="wordmark wordmark--footer"><span class="wordmark-mark" aria-hidden="true"></span>аня</p>
+      <p class="footer-year">2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
